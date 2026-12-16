@@ -5,7 +5,9 @@
 Live: https://hang-up-and-check.vercel.app · Built at Encode London 2026 (Real World track, Google DeepMind and MongoDB bounties).
 
 ## Demo
-[![Halo demo video: 58 seconds](docs/video/halo-demo-poster.jpg)](docs/video/halo-demo-60s.mp4)
+
+https://github.com/user-attachments/assets/642f47b4-7224-46a0-83b3-95b0e911636f
+
 
 58-second demo with no sound.
 

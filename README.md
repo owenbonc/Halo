@@ -4,6 +4,13 @@
 
 Live: https://hang-up-and-check.vercel.app · Built at Encode London 2026 (Real World track, Google DeepMind and MongoDB bounties).
 
+## Demo
+
+https://github.com/user-attachments/assets/642f47b4-7224-46a0-83b3-95b0e911636f
+
+
+58-second demo with no sound.
+
 ## Try it
 - **The caller:** https://hang-up-and-check.vercel.app/call (asks for the demo access code)
 - **Her phone:** https://hang-up-and-check.vercel.app/loved-one
@@ -64,9 +71,10 @@ Open http://localhost:3000 on each phone; a new phone asks whose phone it is. Op
 | Slice | Who |
 |---|---|
 | The call (screener) | ish24cho |
-| The brain (Argon and Atlas) | Josh Lim |
+| The brain (Argon and Atlas) | Josh Lim, Kota |
 | Her app and the design | Owen |
 | Her person's app, alerts, pitch | Josh Lim |
+| Testing, edge cases and UI fixes | Kota |
 
 ## Developing
 Read [AGENTS.md](AGENTS.md), [SPEC.md](SPEC.md) (a copy of the Notion specification; Notion wins), [docs/briefs/README.md](docs/briefs/README.md) and [docs/HANDOVER.md](docs/HANDOVER.md) first. Work on your own `slice/*` branch, never on `main`, and update your file in `docs/status/` after each step.

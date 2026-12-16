@@ -7,7 +7,7 @@ Live: https://hang-up-and-check.vercel.app · Built at Encode London 2026 (Real 
 ## Demo
 [![Halo demo video: 58 seconds](docs/video/halo-demo-poster.jpg)](docs/video/halo-demo-60s.mp4)
 
-58-second demo with no sound ([longer 88-second draft](docs/video/halo-demo.mp4)).
+58-second demo with no sound.
 
 ## Try it
 - **The caller:** https://hang-up-and-check.vercel.app/call (asks for the demo access code)
